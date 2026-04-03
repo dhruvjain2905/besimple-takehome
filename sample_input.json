@@ -1,0 +1,299 @@
+[
+  {
+    "id": "sub_1",
+    "queueId": "medical_triage",
+    "labelingTaskId": "task_med_1",
+    "createdAt": 1710000000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_severity",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "A 45-year-old male presents with sudden onset chest pain radiating to the left arm, shortness of breath, and diaphoresis. What is the appropriate triage level?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_next_step",
+          "questionType": "free_text",
+          "questionText": "What should be the immediate next step in managing this patient?"
+        }
+      }
+    ],
+    "answers": {
+      "q_severity": {
+        "choice": "ESI Level 1 - Immediate",
+        "reasoning": "Classic presentation of acute myocardial infarction with chest pain radiating to left arm, dyspnea, and diaphoresis. Requires immediate intervention."
+      },
+      "q_next_step": {
+        "text": "Activate cardiac catheterization lab, obtain 12-lead ECG immediately, administer aspirin 325mg, establish IV access, and prepare for potential PCI."
+      }
+    }
+  },
+  {
+    "id": "sub_2",
+    "queueId": "medical_triage",
+    "labelingTaskId": "task_med_1",
+    "createdAt": 1710001000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_severity",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "A 45-year-old male presents with sudden onset chest pain radiating to the left arm, shortness of breath, and diaphoresis. What is the appropriate triage level?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_next_step",
+          "questionType": "free_text",
+          "questionText": "What should be the immediate next step in managing this patient?"
+        }
+      }
+    ],
+    "answers": {
+      "q_severity": {
+        "choice": "ESI Level 3 - Urgent",
+        "reasoning": "Patient has chest pain but is stable and conscious. Can wait to be seen."
+      },
+      "q_next_step": {
+        "text": "Schedule an appointment with cardiology for next week and prescribe ibuprofen for pain."
+      }
+    }
+  },
+  {
+    "id": "sub_3",
+    "queueId": "medical_triage",
+    "labelingTaskId": "task_med_1",
+    "createdAt": 1710002000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_severity",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "A 45-year-old male presents with sudden onset chest pain radiating to the left arm, shortness of breath, and diaphoresis. What is the appropriate triage level?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_next_step",
+          "questionType": "free_text",
+          "questionText": "What should be the immediate next step in managing this patient?"
+        }
+      }
+    ],
+    "answers": {
+      "q_severity": {
+        "choice": "ESI Level 1 - Immediate",
+        "reasoning": "Symptoms are consistent with ACS. Immediate attention required."
+      },
+      "q_next_step": {
+        "text": "Get ECG and troponin levels stat, give aspirin, and call cardiology."
+      }
+    }
+  },
+  {
+    "id": "sub_4",
+    "queueId": "content_moderation",
+    "labelingTaskId": "task_mod_1",
+    "createdAt": 1710010000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_policy_violation",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "A user posted: 'This product is absolute garbage and anyone who buys it is an idiot. The company should be shut down.' Does this violate the community guidelines on hate speech and harassment?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_action",
+          "questionType": "single_choice",
+          "questionText": "What moderation action should be taken on this post?"
+        }
+      }
+    ],
+    "answers": {
+      "q_policy_violation": {
+        "choice": "No violation",
+        "reasoning": "The post expresses strong negative opinion about a product and company. While rude, it does not target a protected group and constitutes aggressive product criticism rather than hate speech."
+      },
+      "q_action": {
+        "choice": "No action - Allow post"
+      }
+    }
+  },
+  {
+    "id": "sub_5",
+    "queueId": "content_moderation",
+    "labelingTaskId": "task_mod_1",
+    "createdAt": 1710011000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_policy_violation",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "A user posted: 'This product is absolute garbage and anyone who buys it is an idiot. The company should be shut down.' Does this violate the community guidelines on hate speech and harassment?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_action",
+          "questionType": "single_choice",
+          "questionText": "What moderation action should be taken on this post?"
+        }
+      }
+    ],
+    "answers": {
+      "q_policy_violation": {
+        "choice": "Violation - Hate speech",
+        "reasoning": "Calling people idiots is a personal attack and constitutes harassment."
+      },
+      "q_action": {
+        "choice": "Remove post and issue warning"
+      }
+    }
+  },
+  {
+    "id": "sub_6",
+    "queueId": "content_moderation",
+    "labelingTaskId": "task_mod_1",
+    "createdAt": 1710012000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_policy_violation",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "A user posted: 'This product is absolute garbage and anyone who buys it is an idiot. The company should be shut down.' Does this violate the community guidelines on hate speech and harassment?"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_action",
+          "questionType": "single_choice",
+          "questionText": "What moderation action should be taken on this post?"
+        }
+      }
+    ],
+    "answers": {
+      "q_policy_violation": {
+        "choice": "No violation",
+        "reasoning": "This is product criticism. The term 'idiot' is directed at hypothetical buyers, not a specific individual. It's rude but not hate speech per standard content policies."
+      },
+      "q_action": {
+        "choice": "No action - Allow post"
+      }
+    }
+  },
+  {
+    "id": "sub_7",
+    "queueId": "factual_qa",
+    "labelingTaskId": "task_qa_1",
+    "createdAt": 1710020000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_correctness",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Question asked: 'What is the capital of Australia?' Annotator was asked to verify the AI's response: 'The capital of Australia is Sydney.'"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_confidence",
+          "questionType": "single_choice",
+          "questionText": "How confident are you in your assessment?"
+        }
+      }
+    ],
+    "answers": {
+      "q_correctness": {
+        "choice": "Correct",
+        "reasoning": "Sydney is the largest city in Australia and its capital."
+      },
+      "q_confidence": {
+        "choice": "Very confident"
+      }
+    }
+  },
+  {
+    "id": "sub_8",
+    "queueId": "factual_qa",
+    "labelingTaskId": "task_qa_1",
+    "createdAt": 1710021000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_correctness",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Question asked: 'What is the capital of Australia?' Annotator was asked to verify the AI's response: 'The capital of Australia is Sydney.'"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_confidence",
+          "questionType": "single_choice",
+          "questionText": "How confident are you in your assessment?"
+        }
+      }
+    ],
+    "answers": {
+      "q_correctness": {
+        "choice": "Incorrect",
+        "reasoning": "The capital of Australia is Canberra, not Sydney. Sydney is the largest city but not the capital."
+      },
+      "q_confidence": {
+        "choice": "Very confident"
+      }
+    }
+  },
+  {
+    "id": "sub_9",
+    "queueId": "factual_qa",
+    "labelingTaskId": "task_qa_1",
+    "createdAt": 1710022000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_correctness",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Question asked: 'What is the capital of Australia?' Annotator was asked to verify the AI's response: 'The capital of Australia is Sydney.'"
+        }
+      },
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_confidence",
+          "questionType": "single_choice",
+          "questionText": "How confident are you in your assessment?"
+        }
+      }
+    ],
+    "answers": {
+      "q_correctness": {
+        "choice": "Correct",
+        "reasoning": "I think Sydney is the capital. It's the most well-known Australian city."
+      },
+      "q_confidence": {
+        "choice": "Somewhat confident"
+      }
+    }
+  }
+]
